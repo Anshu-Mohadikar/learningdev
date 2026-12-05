@@ -1,22 +1,24 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Resume</title>
-  </head>
-  <body>
-    <!--Header starts-->
-    <!--------------------------------------Header starts------------------------>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume</title>
+</head>
+
+<body>
+  <!--------------------------------------Header starts------------------------>
+  <header>
+
     <table border="1">
       <tr>
         <td>
           <a href="https://github.com/Anshu-Mohadikar">
             <img style="float: left"
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuTDens1N1kfWD71Qe4YEVaCk7BgQ28jZ2hEn0Znywgw&s=10"
-            alt="Profile Image"
-            width="250"/>
-        </a>
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuTDens1N1kfWD71Qe4YEVaCk7BgQ28jZ2hEn0Znywgw&s=10"
+              alt="Profile Image" width="250" />
+          </a>
         </td>
 
         <td>
@@ -26,96 +28,136 @@
             I am a dedicated web developer with a strong passion for creating
             innovative and user-friendly websites 🚀.
           </p>
+            <ul>
+              <li><a href="#education">Education</a></li>
+              <li><a href="#work-experience">Work Experience</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
         </td>
       </tr>
     </table>
-    <!--------------------------------------Header ends------------------------>
-    <hr />
+  </header>
+  <!--------------------------------------Header ends------------------------>
 
-    <!----------------------------Main Content starts------------------------------->
-    <h2>Education:</h2>
-    <table border="1">
-      <tr>
-        <th>Course</th>
-        <th>University</th>
-        <th>Year</th>
-        <th>Result</th>
-      </tr>
+  <hr />
 
-      <tr>
-        <td>B.tech in CSE</td>
-        <td>Nagpur</td>
-        <td>2027</td>
-        <td>80%</td>
-      </tr>
+  <!----------------------------Main Content starts------------------------------->
+  <main>
+    <section id="education">
+      <h2>Education:</h2>
+      <table border="1">
+        <tr>
+          <th>Course</th>
+          <th>University</th>
+          <th>Year</th>
+          <th>Result</th>
+        </tr>
 
-      <tr>
-        <td>12<sup>th</sup> Grade</td>
-        <td>Maharashtra Board</td>
-        <td>2023</td>
-        <td>85%</td>
-      </tr>
-    </table>
+        <tr>
+          <td>B.tech in CSE</td>
+          <td>Nagpur</td>
+          <td>2027</td>
+          <td>80%</td>
+        </tr>
 
-    <h2>Work Experience:</h2>
-     <p><strong>Oracle Limited</strong></p>
-     <p><i>Technology Analyst</i></p>
-     <ul>
-      <li>
-        Familiarity with SQL, data analysis, APIs/system design, cloud platforms
-        (like AWS, Azure, or Google Cloud), and programming languages such as
-        Python or Java.
-      </li>
-      <li>
-        Experience with Agile/Scrum workflows, testing/QA, and problem-solving.
-      </li>
-      <li>
-        Help design, configure, test, and roll out applications or IT solutions,
-        and resolve technical issues.
-      </li>
-     </ul>
+        <tr>
+          <td>12<sup>th</sup> Grade</td>
+          <td>Maharashtra Board</td>
+          <td>2023</td>
+          <td>85%</td>
+        </tr>
+      </table>
+    </section>
 
-     <p><strong>Tech Mahindra</strong></p>
-     <p><i>Web Developer</i></p>
-     <ul>
-      <li>
-        Developed and maintained web applications using HTML, CSS, and
-        JavaScript.
-      </li>
-      <li>
-        Collaborated with cross-functional teams to deliver high-quality
-        software solutions.
-      </li>
-      <li>Optimized application performance and improved user experience.</li>
-     </ul>
+    <section id="work-experience">
 
-     <p><strong>Infosys Limited</strong></p>
-     <p><i>Full Stack Developer</i></p>
-     <ul>
-      <li>
-        Designed and developed full-stack web applications using modern
-        technologies.
-      </li>
-      <li>
-        Collaborated with stakeholders to gather requirements and translate them
-        into technical specifications.
-      </li>
-      <li>
-        Implemented RESTful APIs and integrated third-party services to enhance
-        application functionality.
-      </li>
-     </ul>
-     <!------------------------Main Content ends----------------->
+      <h2>Work Experience:</h2>
+
+      <article id="oracle">
+        <p><strong>Oracle Limited</strong></p>
+        <p><i>Technology Analyst</i></p>
+        <ul>
+          <li>
+            Familiarity with SQL, data analysis, APIs/system design, cloud platforms
+            (like AWS, Azure, or Google Cloud), and programming languages such as
+            Python or Java.
+          </li>
+          <li>
+            Experience with Agile/Scrum workflows, testing/QA, and problem-solving.
+          </li>
+          <li>
+            Help design, configure, test, and roll out applications or IT solutions,
+            and resolve technical issues.
+          </li>
+        </ul>
+      </article>
+
+      <article id="tech-mahindra">
+        <p><strong>Tech Mahindra</strong></p>
+        <p><i>Web Developer</i></p>
+        <ul>
+          <li>
+            Developed and maintained web applications using HTML, CSS, and
+            JavaScript.
+          </li>
+          <li>
+            Collaborated with cross-functional teams to deliver high-quality
+            software solutions.
+          </li>
+          <li>Optimized application performance and improved user experience.</li>
+        </ul>
+      </article>
+
+      <article id="infosys">
+        <p><strong>Infosys Limited</strong></p>
+        <p><i>Full Stack Developer</i></p>
+        <ul>
+          <li>
+            Designed and developed full-stack web applications using modern
+            technologies.
+          </li>
+          <li>
+            Collaborated with stakeholders to gather requirements and translate them
+            into technical specifications.
+          </li>
+          <li>
+            Implemented RESTful APIs and integrated third-party services to enhance
+            application functionality.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects:</h2>
+      <ul>
+        <li>
+          <strong>Project 1:</strong> Developed a web application for managing student records.
+        </li>
+        <li>
+          <strong>Project 2:</strong> Created a mobile app for tracking fitness activities.
+        </li>
+      </ul>
+    </section>
+
+  </main>
+  <!------------------------Main Content ends----------------->
 
 
-     <!----------------Footer starts : Contact Information------------>
-<h3 id="connectWithMe">Connect With Me: </h3>
+  <footer id="contact">
+    <!----------------Footer starts : Contact Information------------>
+    <h3 id="connectWithMe">Connect With Me: </h3>
     <p>Email: <a href="mailto:anshumohadikar010105@gmail.com">anshumohadikar@example.com</a></p>
     <p>Phone: +91 1234567890</p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/anshumohadikar" target="_blank"></a>linkedin.com/in/anshumohadikar</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/anshumohadikar"
+        target="_blank"></a>linkedin.com/in/anshumohadikar</a></p>
     <p>GitHub: <a href="https://github.com/anshumohadikar" target="_blank">github.com/anshumohadikar</a></p>
-     <!-------------Footer ends-------------------->
+      <a href="#top">Back to Top</a>
 
+    <!-------------Footer ends-------------------->
+  </footer>
 
-  </body>
+</body>
+
 </html>
