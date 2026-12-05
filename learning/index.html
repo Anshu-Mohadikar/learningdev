@@ -191,28 +191,173 @@
     target = specifies where to open the linked document.
     <br /><br />
     <a href="https://roadmap.sh/dashboard" target="_self">Visit Example.com</a>
-    
-    <h5>Target Attribute Values:</h5>
 
-    target="_blank" opens the link in a new tab or window.<br />
-    <a href="https://www.example.com" target="_blank">Visit Example.com</a><br />
+  <h5>Target Attribute Values:</h5>
 
-    target="_self" opens the link in the same tab or window (default behavior).<br />
-    <a href="https://roadmap.sh/dashboard" target="_self">Visit Example.com</a><br />
+  target="_blank" opens the link in a new tab or window.<br />
+  <a href="https://www.example.com" target="_blank">Visit Example.com</a><br />
 
-    target="_parent" opens the link in the parent frame.<br />
-    <a href="https://roadmap.sh/dashboard" target="_parent">Visit Example.com</a><br />
+  target="_self" opens the link in the same tab or window (default behavior).<br />
+  <a href="https://roadmap.sh/dashboard" target="_self">Visit Example.com</a><br />
 
-    target="_top" opens the link in the full body of the window.<br />
-    <a href="https://roadmap.sh/dashboard" target="_top">Visit Example.com</a><br />
+  target="_parent" opens the link in the parent frame.<br />
+  <a href="https://roadmap.sh/dashboard" target="_parent">Visit Example.com</a><br />
 
-    <a href="./aboutus.html">About Us</a>
+  target="_top" opens the link in the full body of the window.<br />
+  <a href="https://roadmap.sh/dashboard" target="_top">Visit Example.com</a><br />
+
+  <a href="./aboutus.html">About Us</a>
 
   </p>
-    <hr />
+  <hr />
+
+
+  <h4>HTML Forms</h4>
+  <p>
+    HTML forms are used to collect user input and submit it to a server for processing. <br />
+    They can include various input elements such as text fields, checkboxes, radio buttons, dropdown menus, and
+    buttons.<br />
+    The &lt;form&gt; tag is used to create a form, and the action attribute specifies the URL where the form data will
+    be sent upon submission.<br />
+  </p>
+
+  <h5>Form Elements:</h5>
+  <ul>
+    <li>&lt;input&gt;: Defines an input field for user data.</li>
+    <li>&lt;label&gt;: Defines a label for an input element.</li>
+    <li>&lt;textarea&gt;: Defines a multi-line text input field.</li>
+    <li>&lt;select&gt;: Defines a dropdown list.</li>
+    <li>&lt;option&gt;: Defines an option in a dropdown list.</li>
+    <li>&lt;button&gt;: Defines a clickable button.</li>
+  </ul>
+
+  <h5>Form Attributes:</h5>
+  <ul>
+    <li>action: Specifies the URL where the form data will be sent upon submission.</li>
+    <li>method: Specifies the HTTP method to use when submitting the form (GET or POST).</li>
+  </ul>
+
+  <h5>Input Element Attributes:</h5>
+  <ul>
+    <li>name: Specifies the name of the input field, which is sent to the server when the form is submitted.</li>
+    <li>id: Specifies a unique identifier for the input element, which can be referenced by the label's for attribute.</li>
+    <li>type: Specifies the type of input field, such as text, email, password, etc.
+      <ul>
+        <li>text: Allows users to enter text.</li>
+        <li>email: Allows users to enter an email address.</li>
+        <li>password: Allows users to enter a password.</li>
+        <li>number: Allows users to enter a numeric value.</li>
+        <li>date: Allows users to select a date.</li>
+        <li>radio: Allows users to select one option from a group of options.</li>
+        <li>checkbox: Allows users to select one or more options.</li>
+        <li>color: Allows users to select a color.</li>
+        <li>file: Allows users to select one or more files from their device.</li>
+        <li>reset : Resets all the input fields in the form to their initial values.</li>
+        <li>submit: Submits the form data to the server.</li>
+      </ul>
+    </li><br />
+    <li>placeholder: Provides a hint or example of the expected input value.</li>
+    <li>minlength: Specifies the minimum number of characters required for the input field.</li>
+    <li>maxlength: Specifies the maximum number of characters allowed for the input field.</li>
+    <li>required: Indicates that the input field must be filled out before submitting the form.</li>
+    <li>disabled: Prevents the input field from being modified or submitted.</li>
+    <li>value: Specifies the initial value of the input field.</li>
+    <li>checked: Indicates that a checkbox or radio button is selected by default.</li>
+  </ul>
+
+  <p>
+    The &lt;label&gt; tag is used to define a label for an input element.<br />
+    It improves accessibility by allowing users to click on the label to focus on the associated input field. The for
+    attribute of the label should match the id of the input element it is associated with.
+  </p>
+
+  <table border="5">
+    <td>
+      <form action="">
+
+        <label for="fName">First Name:</label>
+        <input id="fName" 
+              type="text" 
+              minlength="5" 
+              maxlength="15" 
+              required 
+              placeholder="Enter first name"
+              name="fName"/>
+        
+        <label for="mName">Middle Name:</label>
+        <input id="mName" type="text" minlength="5" maxlength="15" disabled />
+
+        <label for="lName">Last Name:</label>
+        <input id="lName" type="text" minlength="5" maxlength="15" value="Doe" />
+        <br /><br />
+
+        <label for="age">Age:</label>
+        <input id="age" type="number" required />
+        <br /><br />
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" required />
+        <br /><br />
+
+        <label for="dob">Date of Birth:</label>
+        <input id="dob" type="date" required />
+        <br /><br />
+
+        <label for="password">Password:</label>
+        <input id="password" type="password" required />
+        <br /><br />
+
+        <p>Gender:</p>
+        <input id="male" type="radio" name="gender" checked value="male"/> 
+        <label for="male">Male</label><br />
+        <input id="female" type="radio" name="gender" value="female"/> 
+        <label for="female">Female</label><br />
+        <input id="other" type="radio" name="gender" value="other"/> 
+        <label for="other">Other</label>
+        <br /><br />
+
+        <label for="color">Favorite Color:</label>
+        <input id="color" type="color" />
+        <br /><br />
+        
+        <!------Dropdown---->
+        <label for="cotry">Country: </label>
+        <select name="country" id="cotry">
+          <option value="india">India</option>
+          <option value="usa">USA</option>
+          <option value="uk">UK</option>
+          <option value="canada">Canada</option>
+        </select>
+        <br /><br />
+
+        <p>Select Your Known Languages:</p>
+        <input type="checkbox" name="lang" id="english"  value="english"/>
+        <label for="english">English</label>
+
+        <input type="checkbox" name="lang" id="hindi" value="hindi"/>
+        <label for="hindi">Hindi</label>
+
+        <input type="checkbox" name="lang" id="spanish" value="spanish"/>
+        <label for="spanish">Spanish</label>
+
+        <input type="checkbox" name="lang" id="german" value="german" />
+        <label for="german">German</label>
+        <br /><br />
+
+        <label for="feedback">Give Feedback</label>
+        <textarea name="Feedback" id="feedback" cols="50" rows="5" placeholder="enter your comment here..." ></textarea>
+        <br /><br />
+
+        <input type="reset" value="Reset" />
+        <input type="submit" value="Submit" /> 
+
+      </form>
 
 
 
+
+    </td>
+  </table>
   <!--ctrl + alt + downkey :-  for multiple cursors-->
 </body>
 
