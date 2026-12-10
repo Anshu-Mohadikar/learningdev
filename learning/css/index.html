@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to css</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <!-------------------------------Internal css------------------->
+    <!-- <style>
+        h2{
+            color: blueviolet;
+            background-color: rgb(222, 137, 137);
+        }
+
+        p{
+            color: rgb(24, 177, 228);
+            background-color: rgb(17, 17, 17);
+        }
+    </style> -->
+</head>
+
+<body>
+    <p>
+    <ul>
+        <li>Inline css: Define CSS properties using style attribute in the HTML elements.</li>
+        <li>Internal css:Define CSS using &lt;style&gt; tag in &lt;head&gt; section.</li>
+        <li>External css: </li>
+    </ul>
+
+
+    <!----------------------Inline css ----------------------------->
+    <!-- <h2 style="color: hsla(246, 69%, 62%, 0.932); background-color: rgb(214, 103, 220);">Intro to css</h2> -->
+
+    <h2>INTRO TO CSS</h2>
+    <p>The basic goal of the Cascading Stylesheet (CSS) language is to allow a browser engine to paint elements of the
+        page with specific features, like colors, positioning, or decorations. The CSS syntax reflects this goal and its
+        basic building blocks are:
+
+        The property which is an identifier, that is a human-readable name, that defines which feature is considered.
+        The value which describe how the feature must be handled by the engine. Each property has a set of valid values,
+        defined by a formal grammar, as well as a semantic meaning, implemented by the browser engine.
+
+        If style sheets could only apply a declaration to each element of a Web page, they would be pretty useless. The
+        real goal is to apply different declarations to different parts of the document.
+
+        CSS allows this by associating conditions with declarations blocks. Each (valid) declaration block is preceded
+        by one or more comma-separated selectors, which are conditions selecting some elements of the page. A selector
+        list and an associated declarations block, together, are called a ruleset, or often a rule.
+    </p>
+
+    <!-- <input type="submit"> -->
+    <button>Submit the app</button>
+
+    <p>favicon :- used to generate icon for the tab </p>
+
+    <p>priority order when we use all the css inline internal and external :<br />
+    <ol>
+        <li >Inline css is at highest priority</li>
+        <li>Internal is the 2<sup>nd</sup> highest</li>
+        <li>external is the lowest priority</li>
+    </ol>
+    </p>
+
+
+</body>
+
+</html>
