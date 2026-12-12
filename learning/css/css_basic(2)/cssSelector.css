@@ -1,0 +1,37 @@
+/*
+Slector Syntax:-
+
+ selectorType{
+    propertyKey: propertyValue;
+ } 
+*/
+
+
+
+ /*------------  1. Element Selector----------------- */
+/* p{
+    color: rgb(29, 144, 69);
+}
+h2{
+    color: rgb(114, 40, 193);
+    background-color: rgba(133, 101, 61, 0.386);
+} */
+
+
+/* -------------  2. ID Selector  -------------------- */
+/* #p1{
+    color: brown;
+    background-color: rgba(153, 153, 213, 0.489);
+}
+#p2{
+    color: rgb(21, 193, 170);
+} */
+
+
+
+/* <---------------  3. Class Selector ------------- >
+
+recommended to use class selector over id selector as much as possible 
+*/
+
+
