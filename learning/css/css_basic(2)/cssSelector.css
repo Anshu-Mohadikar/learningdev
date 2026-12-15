@@ -1,8 +1,11 @@
 
 body{
-    background-color: rgba(5, 2, 36, 0.158);
+    background-color:#e5e2db;
 }
 
+main{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
 
 /*
 Slector Syntax:-
