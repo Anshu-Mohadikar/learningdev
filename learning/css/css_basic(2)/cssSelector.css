@@ -1,11 +1,28 @@
 
 body{
-    background-color:#e5e2db;
+    /* background-color: hsla(0, 15%, 48%, 0.393); */
+    background-color: #000000;
+    text-align: center;
+    font-family: cursive;
+    font-size: 20px;
+    color: #5c5cdd;
 }
 
-main{
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+a{
+    color: #5c5cdd;;
 }
+
+article{
+    background-color: #9dbf9e;
+    color: #243119;
+    padding: 45px;
+    margin: 50px;
+    border-radius: 20%;
+}
+
+/* main{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+} */
 
 /*
 Slector Syntax:-
@@ -42,15 +59,63 @@ h2{
 } */
 
 
+/* #p1, #p2, #p3,.h2, p{
+    color: brown
+} */
+
 
 /* <---------------  3. Class Selector ------------- >
 
 recommended to use class selector over id selector as much as possible 
 */
 
+/* .highlighter{
+    color: rgb(1, 67, 143);
+   background-color: rgb(153, 111, 193); 
+}
+.p1C{
+    color: rgb(0, 0, 0);
+    background-color: rgba(199, 101, 101, 0.721);
+} */
+
+
+/* -----------------  4. Nested Selector  --------------------> 
+   -------------------- Specificity Order */
+
+/* #nestedID{
+    color: brown;
+} */
+
+/* .nestedClass{
+    color: blueviolet;
+} */
+
+/* p{
+    color: green
+} */
+
+/* --------------- 5. Universal Selector  --------------->*/
+
+/* *{
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(24, 95, 24);
+} */
+
+/* ------------------6. Decendant_Selector ------------------*/
+
+/* #descendant_selector p{
+    color: brown;
+} */
+
+
+/* ------------------7. Direct_Child_Selector ------------------*/
+
+#direct_child_selector > p{
+    color: brown;
+}
 
 
 
-
-
-
+p:hover{
+    color: green;
+}

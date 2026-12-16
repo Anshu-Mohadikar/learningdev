@@ -16,8 +16,8 @@
         >> Class Selector
         >> Universal Selector
         >> Nested Selector
-        >> Direct Child Selector
-        >> Decendant Selector 
+        >> Decendant Selector
+        >> Direct Child Selector     
     -->
 
     <header>
@@ -25,25 +25,28 @@
     </header>
 
     <main>
-        <article>
-            <h2>Element_Selector</h2>
-            <p id="p1">The CSS selectors module defines the patterns to select elements to which a set of CSS rules are
-                then
+        <article id="Element_Selector">
+            <h2 class="h2">Element_Selector</h2>
+            <p id="p1" class="highlighter">
+                The CSS selectors module defines the patterns to select elements to which a set of CSS rules are then
                 applied along with their specificity. The CSS selectors module provides us with more than 60 selectors
-                and five combinators. Other modules provide additional pseudo-class selectors and pseudo-elements.</p>
+                and five combinators. Other modules provide additional pseudo-class selectors and pseudo-elements.
+            </p>
         </article>
 
-        <article>
+        <article id="ID_Selector">
             <h2>ID_Selector</h2>
-            <p id="p2">CSS ID selector selects a single element with a particular value for the id attribute. An id in
-                CSS is
+            <p id="p2" class="highlighter p1C">
+                CSS ID selector selects a single element with a particular value for the id attribute. An id in CSS is
                 denoted by the "#" (hash) symbol. The same class can be applied to multiple elements, but an id is
-                unique for an element.</p>
+                unique for an element.
+            </p>
         </article>
 
-        <article>
-            <h2>Class_Selector</h2>
-            <p id="p3">The class selector is one of the most commonly used selectors in CSS, allowing developers to
+        <article id="class_selector">
+            <h2 class="h2">Class_Selector</h2>
+            <p id="p3" class="highlighter">The class selector is one of the most commonly used selectors in CSS,
+                allowing developers to
                 target and
                 style HTML elements that have a specific class attribute. Unlike element selectors that select all
                 instances of a particular div or p tag, the class selector provides more granular control, enabling
@@ -53,7 +56,94 @@
             </p>
         </article>
 
-       <a href="" title="home">BacktoHome</a>
+        <!-- <a href="" title="home">BacktoHome</a>--- <p>You <em>have</em> to hurry up!</p> -->
+
+        <article id="nested_selector">
+            <h2>Nested selector</h2>
+
+            <p id="nestedID" class="nestedClass">
+                The nested selector in CSS is a powerful feature that allows you to apply styles to elements within the
+                context of another element. This is achieved using the & selector, which explicitly states the
+                relationship between the parent and child rules. The & selector makes the nested child rule selectors
+                relative to the parent element, ensuring that the styles are applied correctly to the elements they are
+                intended to affect.</p>
+            <h4>Priority_Order:</h4>
+            <ol>
+                <li>ID</li>
+                <li>Class</li>
+                <li>Element</li>
+            </ol>
+            </p>
+        </article>
+
+
+        <article id="descendant_selector">
+
+            <h2>Descendant_Selector</h2>
+
+            <p>
+                Descendant selectors in CSS are used to select all child elements of a specified tag. They are
+                represented by a single space between the first and second selectors. For example, the CSS property
+                color can be applied to all (p) elements within a(div) element using the descendant selector: div p {
+                color: red; }. This selector will
+                apply the color property to all child (p) elements of the
+                (div) element.
+            </p>
+
+            <section>
+                <p>A descendant selector is more general than a child selector.</p>
+                <p>descendant selector will match all elements that are descendants of a specified element</p>
+                <p>a child selector will only match elements that are direct descendants of a specified element.</p>
+            </section>
+            <p>
+                Descendant selectors are particularly useful for targeting nested elements within a document's
+                structure.
+                They allow for precise selection of elements that are not direct children of the specified element but
+                are still part of the same DOM tree. This can be particularly useful for styling or manipulating
+                elements that are not immediately visible or are not part of the direct structure of the document.
+            </p>
+        </article>
+
+
+        <article id="direct_child_selector">
+            <h2>Direct_Child_Selector</h2>
+            <p>
+                The direct child selector in CSS is a powerful tool that allows you to apply styles only to elements
+                that
+                are immediate children of a specified parent element. This is achieved using the greater-than combinator
+                (>) between two selectors. For example, the rule parent > child matches only the child elements that are
+                immediate children of parent.
+            </p>
+
+            <section>
+                <p>CSS child selector selects all the direct children of a particular element.</p>
+                <p>This is denoted by '>' (Greater than) symbol.</p>
+                <p>It will not select elements that are further nested inside the child elements.</p>
+            </section>
+            <p>
+                The direct child selector is particularly useful in scenarios where the immediate relationship has
+                design
+                meaning, such as in list levels, card anatomy, form groups, grid items, and component boundaries. It
+                helps to enforce component isolation and predictability in modern frontend development frameworks like
+                React or Vue
+            </p>
+        </article>
+
+<hr /><hr />
+<!-------------------------------------  colors   -------------------------------------------->
+
+
+<p>to check the contrast color combination:<br>
+    ->> <a href="https://coolors.co/" target="_blank">coolors contrast checker</a>
+    <br>
+    ->>  WebAim
+
+
+</p> 
+
+
+
+
 
     </main>
 </body>
