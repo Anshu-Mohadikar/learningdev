@@ -1,21 +1,27 @@
+article{
+    border: 4px dashed black;
+    width: 60%;
+}
 
 main{
     
     /* border: 4px dotted black;
     border: 4px dashed black; */
-
-    /* border-radius: 5%; */
- 
-    
-    
+    /* border-radius: 5%; */  
     border: 2px solid black;
-    width: 50%;
+    /* width: 50%; */
     
+}
+
+body{
+    background-color: #f0fff0;
+    font-size: 1em;
 }
 
 section{
     border: 4px dashed darkgreen;
-    width: 50vw;
-    height: 50vh;
-    
+    /* width: 50vw;
+    height: 50vh; */
+    font-size: 2em;
 }
+
