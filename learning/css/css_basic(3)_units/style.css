@@ -1,0 +1,21 @@
+
+main{
+    
+    /* border: 4px dotted black;
+    border: 4px dashed black; */
+
+    /* border-radius: 5%; */
+ 
+    
+    
+    border: 2px solid black;
+    width: 50%;
+    
+}
+
+section{
+    border: 4px dashed darkgreen;
+    width: 50vw;
+    height: 50vh;
+    
+}
