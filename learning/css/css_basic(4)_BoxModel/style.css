@@ -1,0 +1,12 @@
+div {
+  border: 15px solid green;
+  padding: 40px;
+  text-align: center;
+  width: 50%;
+  margin: 30px;
+}
+
+/* padding: top right bottom left 
+   margin: top right bottom left
+*/
+
