@@ -1,12 +1,26 @@
-div {
+/* div {
   border: 15px solid green;
   padding: 40px;
   text-align: center;
   width: 50%;
   margin: 30px; 
-}
+} */
 
 /* padding: top right bottom left 
    margin: top right bottom left
 */
+body{
+  background-color: black;
+}
 
+h1{
+  border: 2px solid white;
+  margin: 20px;
+  font-weight: 900;
+  display: inline-block;
+  background-image: url("fire.gif");
+  background-position: bottom center;
+  background-size: 100% 300%;
+  background-clip: text;
+  color: transparent;
+}
